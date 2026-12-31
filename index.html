@@ -297,7 +297,16 @@
     .nav-right{display:flex;gap:8px;align-items:center}
     .nav-kbd{font-family:var(--mono),monospace;font-size:10px;padding:2px 6px;border-radius:4px;border:1px solid rgba(255,255,255,.45)}
     @media (hover:none),(pointer:coarse){.nav-kbd{display:none}.cmd-foot .cmd-kbd{display:none}.cmd-foot{justify-content:flex-start}}
-    @media (max-width:880px){ .nav-links{display:none} }
+    @media (max-width:1200px){ .nav-links{display:none} }
+    @media (max-width:600px){
+      .nav-right{gap:5px}
+      .nav-cta{min-width:0;padding:6px 9px;gap:5px}
+      .nav-kbd{display:none}
+    }
+    @media (max-width:380px){
+      .nav{padding-inline:12px}
+      .nav-cta{padding-inline:7px;font-size:10px}
+    }
 
     /* Section scaffold */
     .section{position:relative;padding:72px var(--pad-x);max-width:var(--maxw);margin:0 auto;scroll-margin-top:96px}
@@ -795,6 +804,7 @@
     </div>
     <div class="nav-right">
       <a href="games.html" class="nav-cta nav-games" data-cursor><span>Games</span></a>
+      <a href="links.html" class="nav-cta" data-cursor><span>Links</span></a>
       <button class="nav-cta" id="cmd-open" data-cursor>
         <span>Search</span>
         <span class="nav-kbd">⌘K</span>
@@ -2135,6 +2145,7 @@
           { kind:'nav',  label:'Packages',      meta:'packages',     href:'#packages' },
           { kind:'nav',  label:'Stack',         meta:'stack',        href:'#stack' },
           { kind:'nav',  label:'Contact',       meta:'contact',      href:'#contact' },
+          { kind:'link', label:'Links',         meta:'Social profiles', href:'links.html' },
           { kind:'link', label:'Email Kethan',  meta:'mailto',       href:'mailto:kethandosapati@gmail.com' },
           { kind:'link', label:'GitHub',        meta:'@DKethan',     href:'https://github.com/DKethan' },
           { kind:'link', label:'LinkedIn',      meta:'kethan-dosapati', href:'https://www.linkedin.com/in/kethan-dosapati/' },
